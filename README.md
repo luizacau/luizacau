@@ -1,4 +1,4 @@
-### Oi, eu sou a Luiza 👋
+### Oi, eu sou a Luiza Cau 👋
 
 Estudante de **Sistemas de Informação** explorando desenvolvimento de software, web e ambientes Linux. Uso este espaço para versionar meus projetos acadêmicos, exercícios e testes de código.
 
